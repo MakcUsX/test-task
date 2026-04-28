@@ -1,0 +1,57 @@
+$font-stack: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+$text-color: #1e2430;
+$page-bg: #f2f4f8;
+
+:root {
+  --app-header-bg: #ffffff;
+  --app-text-main: #1e2430;
+  --app-text-muted: #5b6475;
+  --app-tab-border: #c8d0de;
+  --app-tab-bg: #f8faff;
+  --app-tab-hover-border: #7b8daf;
+  --app-tab-hover-bg: #eef3ff;
+  --app-tab-active: #1f4abf;
+
+  --text-panel-border: #d8dfeb;
+  --text-heading: #14213d;
+  --text-content-gap: 14px;
+
+  --form-base-text: #1f344f;
+  --form-field-font-size: 14px;
+  --form-left-offset: 175px;
+
+  --buttons-base-gray-border: #b6b6b6;
+  --buttons-base-gray-bg: #ececec;
+  --buttons-danger: #d32824;
+  --buttons-success: #78a63b;
+
+  --scheme-node-width: 200px;
+  --scheme-line-color: #b8bdc6;
+
+  --slider-strip-accent: #920f20;
+
+  --black-hero-text: #f7fbff;
+  --black-hero-border: rgba(255, 255, 255, 0.14);
+
+  --beauty-blue-button-border: #3d5e88;
+  --beauty-switch-bg: #efefef;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-stack;
+  color: $text-color;
+  background: $page-bg;
+}
